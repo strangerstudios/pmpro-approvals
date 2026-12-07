@@ -65,7 +65,7 @@ class PMPro_Approvals {
 		//add support for PMPro BuddyPress Add On
 		add_filter( 'pmpro_bp_directory_sql_parts', array( 'PMPro_Approvals', 'buddypress_sql' ), 10, 2 );
 
-		// Mark the approval log user meta as protected.
+		// Mark the approval user meta as protected.
 		add_filter( 'is_protected_meta', array( 'PMPro_Approvals', 'is_protected_meta' ), 10, 3 );
 	}
 
@@ -1991,10 +1991,12 @@ class PMPro_Approvals {
 	}
 
 	/**
-	 * Mark the approval log user meta as protected.
+	 * Mark the approval user meta as protected.
 	 *
-	 * The approval log is internal data for admins. WordPress, PMPro and other
-	 * plugins check this before showing or editing a user's meta.
+	 * This covers the approval log and each level's approval status
+	 * (pmpro_approval_{level_id}). Both are internal data that this Add On
+	 * shows through its own screens. WordPress, PMPro and other plugins check
+	 * this before showing or editing a user's meta.
 	 *
 	 * @since TBD
 	 *
@@ -2004,7 +2006,7 @@ class PMPro_Approvals {
 	 * @return bool
 	 */
 	public static function is_protected_meta( $protected, $meta_key, $meta_type ) {
-		if ( 'user' === $meta_type && 'pmpro_approval_log' === $meta_key ) {
+		if ( 'user' === $meta_type && 0 === strpos( $meta_key, 'pmpro_approval_' ) ) {
 			return true;
 		}
 		return $protected;
