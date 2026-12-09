@@ -3,7 +3,7 @@
 Plugin Name: Paid Memberships Pro - Approvals Add On
 Plugin URI: https://www.paidmembershipspro.com/add-ons/approval-process-membership/
 Description: Grants administrators the ability to approve/deny memberships after signup.
-Version: 1.8.3
+Version: 1.8.4
 Author: Stranger Studios
 Author URI: https://www.paidmembershipspro.com
 Text Domain: pmpro-approvals
@@ -1998,7 +1998,7 @@ class PMPro_Approvals {
 	 * shows through its own screens. WordPress, PMPro and other plugins check
 	 * this before showing or editing a user's meta.
 	 *
-	 * @since TBD
+	 * @since 1.8.4
 	 *
 	 * @param bool   $protected Whether the meta key is protected.
 	 * @param string $meta_key  The meta key.
