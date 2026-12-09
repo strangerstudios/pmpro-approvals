@@ -2,40 +2,40 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Approvals Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Approvals Add On 1.8.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T19:44:30+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:43:25+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Approvals Add On 1.8.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-approvals\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:3
 msgid "Paid Memberships Pro - Approvals Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/approval-process-membership/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:5
 msgid "Grants administrators the ability to approve/deny memberships after signup."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:7
 msgid "Stranger Studios"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -47,10 +47,10 @@ msgstr ""
 #: adminpages/approvals.php:95
 #: adminpages/userinfo.php:93
 #: classes/class-pmpro-approvals-member-edit-panel.php:20
-#: pmpro-approvals.php:216
-#: pmpro-approvals.php:235
-#: pmpro-approvals.php:237
-#: pmpro-approvals.php:253
+#: pmpro-approvals.php:219
+#: pmpro-approvals.php:238
+#: pmpro-approvals.php:240
+#: pmpro-approvals.php:256
 msgid "Approvals"
 msgstr ""
 
@@ -60,18 +60,18 @@ msgid "Search Approvals"
 msgstr ""
 
 #: adminpages/approvals.php:106
-#: pmpro-approvals.php:418
+#: pmpro-approvals.php:421
 msgid "Paid Memberships Pro - Approvals Add On Documentation"
 msgstr ""
 
 #: adminpages/approvals.php:106
-#: pmpro-approvals.php:418
+#: pmpro-approvals.php:421
 msgid "Approvals Add On"
 msgstr ""
 
 #. translators: %s: Link to Approvals Add On documentation.
 #: adminpages/approvals.php:108
-#: pmpro-approvals.php:422
+#: pmpro-approvals.php:425
 #, php-format
 msgid "Learn more about using the %s."
 msgstr ""
@@ -95,21 +95,21 @@ msgstr ""
 #: adminpages/approvals.php:132
 #: adminpages/approvals.php:265
 #: classes/class-pmpro-approvals-member-edit-panel.php:90
-#: pmpro-approvals.php:1520
+#: pmpro-approvals.php:1523
 msgid "Pending"
 msgstr ""
 
 #: adminpages/approvals.php:133
 #: adminpages/approvals.php:259
 #: classes/class-pmpro-approvals-member-edit-panel.php:84
-#: pmpro-approvals.php:848
+#: pmpro-approvals.php:851
 msgid "Approved"
 msgstr ""
 
 #: adminpages/approvals.php:134
 #: adminpages/approvals.php:262
 #: classes/class-pmpro-approvals-member-edit-panel.php:87
-#: pmpro-approvals.php:1517
+#: pmpro-approvals.php:1520
 msgid "Denied"
 msgstr ""
 
@@ -272,7 +272,6 @@ msgstr ""
 msgid "Approve %s?"
 msgstr ""
 
-#. translators: %s: member display name
 #: adminpages/userinfo.php:130
 #, php-format
 msgid "Deny %s?"
@@ -299,20 +298,20 @@ msgstr ""
 #: adminpages/userinfo.php:203
 #: classes/class-pmpro-approvals-member-edit-panel.php:70
 #: classes/class-pmpro-approvals-member-edit-panel.php:106
-#: pmpro-approvals.php:1747
-#: pmpro-approvals.php:1763
+#: pmpro-approvals.php:1750
+#: pmpro-approvals.php:1766
 msgid "Email Confirmation"
 msgstr ""
 
 #: adminpages/userinfo.php:206
 #: classes/class-pmpro-approvals-member-edit-panel.php:108
-#: pmpro-approvals.php:1766
+#: pmpro-approvals.php:1769
 msgid "Confirmed"
 msgstr ""
 
 #: adminpages/userinfo.php:208
 #: classes/class-pmpro-approvals-member-edit-panel.php:110
-#: pmpro-approvals.php:1768
+#: pmpro-approvals.php:1771
 msgid "Not Confirmed"
 msgstr ""
 
@@ -551,256 +550,256 @@ msgstr ""
 msgid "Your membership account has been denied."
 msgstr ""
 
-#: pmpro-approvals.php:159
+#: pmpro-approvals.php:162
 msgid "The Members List Pending link has been removed; this filter has no effect."
 msgstr ""
 
-#: pmpro-approvals.php:412
+#: pmpro-approvals.php:415
 msgid "Approval Settings"
 msgstr ""
 
-#: pmpro-approvals.php:432
+#: pmpro-approvals.php:435
 msgid "Requires Approval?"
 msgstr ""
 
-#: pmpro-approvals.php:435
+#: pmpro-approvals.php:438
 msgid "No."
 msgstr ""
 
-#: pmpro-approvals.php:436
+#: pmpro-approvals.php:439
 msgid "Yes. Admin must approve new members for this level."
 msgstr ""
 
-#: pmpro-approvals.php:438
+#: pmpro-approvals.php:441
 msgid "Yes. User must have an approved membership for a different level."
 msgstr ""
 
-#: pmpro-approvals.php:439
+#: pmpro-approvals.php:442
 msgid "Yes. User must have an approved membership for a different level AND admin must approve new members for this level."
 msgstr ""
 
-#: pmpro-approvals.php:450
+#: pmpro-approvals.php:453
 msgid "Which Level?"
 msgstr ""
 
 #. translators: %1$s: membership level name
-#: pmpro-approvals.php:470
+#: pmpro-approvals.php:473
 #, php-format
 msgid "%1$s does not require approval, so any member of %1$s can check out for this level. To require an admin-approved membership, set %1$s to \"Yes. Admin must approve new members for this level.\""
 msgstr ""
 
-#: pmpro-approvals.php:706
+#: pmpro-approvals.php:709
 msgid "Your previous application for this level has been denied. You will not be allowed to check out."
 msgstr ""
 
-#: pmpro-approvals.php:716
+#: pmpro-approvals.php:719
 #, php-format
 msgid "Since your application to the %s level has been denied, you may not check out for this level."
 msgstr ""
 
-#: pmpro-approvals.php:722
+#: pmpro-approvals.php:725
 #, php-format
 msgid "Your application to %s is still pending."
 msgstr ""
 
-#: pmpro-approvals.php:726
+#: pmpro-approvals.php:729
 #, php-format
 msgid "You must be approved for %s before checking out here."
 msgstr ""
 
-#: pmpro-approvals.php:728
+#: pmpro-approvals.php:731
 #, php-format
 msgid "You must register and be approved for <a href=\"%1$s\">%2$s</a> before checking out here."
 msgstr ""
 
-#: pmpro-approvals.php:752
+#: pmpro-approvals.php:755
 msgid "You should pass a level ID to getUserApproval."
 msgstr ""
 
-#: pmpro-approvals.php:799
+#: pmpro-approvals.php:802
 msgid "You should pass a level ID to getUserApprovalStatus."
 msgstr ""
 
-#: pmpro-approvals.php:829
+#: pmpro-approvals.php:832
 msgid "approved"
 msgstr ""
 
-#: pmpro-approvals.php:843
+#: pmpro-approvals.php:846
 #, php-format
 msgid "%1$s on %2$s by %3$s"
 msgstr ""
 
-#: pmpro-approvals.php:845
+#: pmpro-approvals.php:848
 #, php-format
 msgid "%1$s on %2$s"
 msgstr ""
 
-#: pmpro-approvals.php:854
-#: pmpro-approvals.php:1583
+#: pmpro-approvals.php:857
+#: pmpro-approvals.php:1586
 msgid "pending"
 msgstr ""
 
-#: pmpro-approvals.php:856
+#: pmpro-approvals.php:859
 #, php-format
 msgid "Pending Approval for %s"
 msgstr ""
 
-#: pmpro-approvals.php:1159
-#: pmpro-approvals.php:1227
-#: pmpro-approvals.php:1280
+#: pmpro-approvals.php:1162
+#: pmpro-approvals.php:1230
+#: pmpro-approvals.php:1283
 msgid "You do not have permission to perform approvals."
 msgstr ""
 
-#: pmpro-approvals.php:1166
+#: pmpro-approvals.php:1169
 msgid "No level ID given. Please pass a level ID to approveMember()."
 msgstr ""
 
-#: pmpro-approvals.php:1188
+#: pmpro-approvals.php:1191
 msgid "Member was approved."
 msgstr ""
 
-#: pmpro-approvals.php:1234
+#: pmpro-approvals.php:1237
 msgid "No level ID given. Please pass a level ID to denyMember()."
 msgstr ""
 
-#: pmpro-approvals.php:1256
+#: pmpro-approvals.php:1259
 msgid "Member was denied."
 msgstr ""
 
-#: pmpro-approvals.php:1287
+#: pmpro-approvals.php:1290
 msgid "No level ID given. Please pass a level ID to resetMember()."
 msgstr ""
 
-#: pmpro-approvals.php:1307
+#: pmpro-approvals.php:1310
 msgid "Approval reset."
 msgstr ""
 
-#: pmpro-approvals.php:1467
+#: pmpro-approvals.php:1470
 msgid "Membership Pending Approval"
 msgstr ""
 
-#: pmpro-approvals.php:1469
+#: pmpro-approvals.php:1472
 msgid "Membership Denied"
 msgstr ""
 
-#: pmpro-approvals.php:1494
+#: pmpro-approvals.php:1497
 msgid "Your membership requires approval before you are able to view this content."
 msgstr ""
 
-#: pmpro-approvals.php:1496
+#: pmpro-approvals.php:1499
 msgid "Your membership application has been denied. Contact the site owners if you believe this is an error."
 msgstr ""
 
 #. translators: %s: Membership approval status, e.g. Pending or Denied
-#: pmpro-approvals.php:1530
+#: pmpro-approvals.php:1533
 #, php-format
 msgid "%s Approval"
 msgstr ""
 
-#: pmpro-approvals.php:1587
+#: pmpro-approvals.php:1590
 #, php-format
 msgid "Thank you for your membership to %1$s. Your %2$s membership status is: <b>%3$s</b>."
 msgstr ""
 
-#: pmpro-approvals.php:1609
+#: pmpro-approvals.php:1612
 #, php-format
 msgid "Below are details about your membership account and a receipt for your initial membership invoice. A welcome email with a copy of your initial membership invoice has been sent to %s."
 msgstr ""
 
-#: pmpro-approvals.php:1621
+#: pmpro-approvals.php:1624
 msgid "A user has been approved for !!membership_level_name!!"
 msgstr ""
 
-#: pmpro-approvals.php:1622
+#: pmpro-approvals.php:1625
 msgid "Approvals - Approved Email (admin)"
 msgstr ""
 
-#: pmpro-approvals.php:1627
+#: pmpro-approvals.php:1630
 msgid "A user has been denied for !!membership_level_name!!"
 msgstr ""
 
-#: pmpro-approvals.php:1628
+#: pmpro-approvals.php:1631
 msgid "Approvals - Denied Email (admin)"
 msgstr ""
 
-#: pmpro-approvals.php:1633
+#: pmpro-approvals.php:1636
 msgid "A user requires approval"
 msgstr ""
 
-#: pmpro-approvals.php:1634
+#: pmpro-approvals.php:1637
 msgid "Approvals - Requires Approval (admin)"
 msgstr ""
 
-#: pmpro-approvals.php:1641
+#: pmpro-approvals.php:1644
 msgid "Your membership to !!sitename!! has been approved."
 msgstr ""
 
-#: pmpro-approvals.php:1642
+#: pmpro-approvals.php:1645
 msgid "Approvals - Approved Email"
 msgstr ""
 
-#: pmpro-approvals.php:1647
+#: pmpro-approvals.php:1650
 msgid "Your membership to !!sitename!! has been denied."
 msgstr ""
 
-#: pmpro-approvals.php:1648
+#: pmpro-approvals.php:1651
 msgid "Approvals - Denied Email"
 msgstr ""
 
-#: pmpro-approvals.php:1667
+#: pmpro-approvals.php:1670
 msgid "Your membership account is now pending. You will be notified once your account has been approved/denied."
 msgstr ""
 
-#: pmpro-approvals.php:1708
+#: pmpro-approvals.php:1711
 msgid "Extra Fields:"
 msgstr ""
 
-#: pmpro-approvals.php:1805
+#: pmpro-approvals.php:1808
 msgid "Approval Statuses"
 msgstr ""
 
 #. translators: %s: membership level name
-#: pmpro-approvals.php:1828
+#: pmpro-approvals.php:1831
 #, php-format
 msgid "View %s Application"
 msgstr ""
 
-#: pmpro-approvals.php:1849
+#: pmpro-approvals.php:1852
 msgid "Manage Approval Statuses"
 msgstr ""
 
-#: pmpro-approvals.php:1861
+#: pmpro-approvals.php:1864
 msgid "User Approval Log"
 msgstr ""
 
 #. translators: %d: membership level ID
-#: pmpro-approvals.php:1938
+#: pmpro-approvals.php:1941
 #, php-format
 msgid "level #%d"
 msgstr ""
 
 #. translators: 1: approval status, 2: membership level name, 3: approver login, 4: date
-#: pmpro-approvals.php:1942
+#: pmpro-approvals.php:1945
 #, php-format
 msgid "%1$s for %2$s by %3$s on %4$s"
 msgstr ""
 
-#: pmpro-approvals.php:1984
+#: pmpro-approvals.php:1987
 msgid "No approval history found."
 msgstr ""
 
-#: pmpro-approvals.php:2221
+#: pmpro-approvals.php:2246
 msgid "View Documentation"
 msgstr ""
 
-#: pmpro-approvals.php:2221
+#: pmpro-approvals.php:2246
 msgid "Docs"
 msgstr ""
 
-#: pmpro-approvals.php:2222
+#: pmpro-approvals.php:2247
 msgid "Visit Customer Support Forum"
 msgstr ""
 
-#: pmpro-approvals.php:2222
+#: pmpro-approvals.php:2247
 msgid "Support"
 msgstr ""

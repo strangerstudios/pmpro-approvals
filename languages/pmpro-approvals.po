@@ -2,56 +2,59 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Approvals Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Approvals Add On 1.8.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T19:44:30+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:43:25+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Approvals Add On 1.8.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-approvals\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:3
 msgid "Paid Memberships Pro - Approvals Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/approval-process-membership/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:5
 msgid "Grants administrators the ability to approve/deny memberships after signup."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:7
 msgid "Stranger Studios"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-approvals.php
+#: pmpro-approvals.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
 #: adminpages/approvals.php:6
-#: adminpages/userinfo.php:6
 #: adminpages/approvals.php:10
+#: adminpages/userinfo.php:6
 #: adminpages/userinfo.php:10
 msgid "You do not have permissions to perform this action."
 msgstr ""
 
 #: adminpages/approvals.php:55
+#: adminpages/approvals.php:61
+#: adminpages/approvals.php:59
+#: adminpages/approvals.php:91
+#: adminpages/approvals.php:95
 #: pmpro-approvals.php:170
 #: pmpro-approvals.php:189
 #: pmpro-approvals.php:191
 #: pmpro-approvals.php:207
-#: adminpages/approvals.php:61
 #: pmpro-approvals.php:181
 #: pmpro-approvals.php:200
 #: pmpro-approvals.php:202
@@ -69,25 +72,26 @@ msgstr ""
 #: pmpro-approvals.php:231
 #: pmpro-approvals.php:195
 #: pmpro-approvals.php:232
-#: adminpages/approvals.php:59
 #: pmpro-approvals.php:204
 #: pmpro-approvals.php:223
 #: pmpro-approvals.php:225
 #: pmpro-approvals.php:241
-#: adminpages/approvals.php:91
-#: adminpages/userinfo.php:68
-#: classes/class-pmpro-approvals-member-edit-panel.php:20
 #: pmpro-approvals.php:209
 #: pmpro-approvals.php:228
 #: pmpro-approvals.php:246
-#: adminpages/approvals.php:95
-#: adminpages/userinfo.php:72
 #: pmpro-approvals.php:234
 #: pmpro-approvals.php:250
-#: adminpages/userinfo.php:93
 #: pmpro-approvals.php:235
 #: pmpro-approvals.php:237
 #: pmpro-approvals.php:253
+#: pmpro-approvals.php:219
+#: pmpro-approvals.php:238
+#: pmpro-approvals.php:240
+#: pmpro-approvals.php:256
+#: adminpages/userinfo.php:68
+#: adminpages/userinfo.php:72
+#: adminpages/userinfo.php:93
+#: classes/class-pmpro-approvals-member-edit-panel.php:20
 msgid "Approvals"
 msgstr ""
 
@@ -98,9 +102,14 @@ msgid "All"
 msgstr ""
 
 #: adminpages/approvals.php:67
+#: adminpages/approvals.php:73
+#: adminpages/approvals.php:72
+#: adminpages/approvals.php:128
+#: adminpages/approvals.php:259
+#: adminpages/approvals.php:132
+#: adminpages/approvals.php:265
 #: pmpro-approvals.php:1269
 #: pmpro-approvals.php:1278
-#: adminpages/approvals.php:73
 #: pmpro-approvals.php:1396
 #: pmpro-approvals.php:1359
 #: pmpro-approvals.php:1389
@@ -108,24 +117,25 @@ msgstr ""
 #: pmpro-approvals.php:1410
 #: pmpro-approvals.php:1446
 #: pmpro-approvals.php:1452
-#: adminpages/approvals.php:72
 #: pmpro-approvals.php:1474
-#: adminpages/approvals.php:128
-#: adminpages/approvals.php:259
-#: classes/class-pmpro-approvals-member-edit-panel.php:90
 #: pmpro-approvals.php:1438
 #: pmpro-approvals.php:1472
-#: adminpages/approvals.php:132
-#: adminpages/approvals.php:265
 #: pmpro-approvals.php:1445
 #: pmpro-approvals.php:1478
 #: pmpro-approvals.php:1520
+#: pmpro-approvals.php:1523
+#: classes/class-pmpro-approvals-member-edit-panel.php:90
 msgid "Pending"
 msgstr ""
 
 #: adminpages/approvals.php:72
-#: pmpro-approvals.php:715
 #: adminpages/approvals.php:78
+#: adminpages/approvals.php:73
+#: adminpages/approvals.php:129
+#: adminpages/approvals.php:253
+#: adminpages/approvals.php:133
+#: adminpages/approvals.php:259
+#: pmpro-approvals.php:715
 #: pmpro-approvals.php:758
 #: pmpro-approvals.php:756
 #: pmpro-approvals.php:751
@@ -133,16 +143,12 @@ msgstr ""
 #: pmpro-approvals.php:773
 #: pmpro-approvals.php:774
 #: pmpro-approvals.php:782
-#: adminpages/approvals.php:73
 #: pmpro-approvals.php:804
-#: adminpages/approvals.php:129
-#: adminpages/approvals.php:253
-#: classes/class-pmpro-approvals-member-edit-panel.php:84
 #: pmpro-approvals.php:818
-#: adminpages/approvals.php:133
-#: adminpages/approvals.php:259
 #: pmpro-approvals.php:825
 #: pmpro-approvals.php:848
+#: pmpro-approvals.php:851
+#: classes/class-pmpro-approvals-member-edit-panel.php:84
 msgid "Approved"
 msgstr ""
 
@@ -151,12 +157,13 @@ msgstr ""
 #: adminpages/approvals.php:74
 #: adminpages/approvals.php:130
 #: adminpages/approvals.php:256
-#: classes/class-pmpro-approvals-member-edit-panel.php:87
-#: pmpro-approvals.php:1435
 #: adminpages/approvals.php:134
 #: adminpages/approvals.php:262
+#: classes/class-pmpro-approvals-member-edit-panel.php:87
+#: pmpro-approvals.php:1435
 #: pmpro-approvals.php:1442
 #: pmpro-approvals.php:1517
+#: pmpro-approvals.php:1520
 msgid "Denied"
 msgstr ""
 
@@ -206,11 +213,11 @@ msgid "ID"
 msgstr ""
 
 #: adminpages/approvals.php:158
-#: adminpages/userinfo.php:50
 #: adminpages/approvals.php:165
-#: adminpages/userinfo.php:56
 #: adminpages/approvals.php:170
 #: adminpages/approvals.php:176
+#: adminpages/userinfo.php:50
+#: adminpages/userinfo.php:56
 msgid "Username"
 msgstr ""
 
@@ -222,15 +229,15 @@ msgid "Name"
 msgstr ""
 
 #: adminpages/approvals.php:160
-#: adminpages/userinfo.php:54
 #: adminpages/approvals.php:167
-#: adminpages/userinfo.php:60
 #: adminpages/approvals.php:172
 #: adminpages/approvals.php:178
 #: adminpages/approvals.php:147
 #: adminpages/approvals.php:242
 #: adminpages/approvals.php:151
 #: adminpages/approvals.php:248
+#: adminpages/userinfo.php:54
+#: adminpages/userinfo.php:60
 msgid "Email"
 msgstr ""
 
@@ -246,22 +253,22 @@ msgid "Membership"
 msgstr ""
 
 #: adminpages/approvals.php:163
-#: adminpages/userinfo.php:70
-#: pmpro-approvals.php:1403
-#: pmpro-approvals.php:1412
 #: adminpages/approvals.php:170
-#: adminpages/userinfo.php:76
 #: adminpages/approvals.php:175
 #: adminpages/approvals.php:181
 #: adminpages/approvals.php:150
 #: adminpages/approvals.php:249
-#: adminpages/userinfo.php:101
-#: classes/class-pmpro-approvals-member-edit-panel.php:68
-#: classes/class-pmpro-approvals-member-edit-panel.php:104
 #: adminpages/approvals.php:154
 #: adminpages/approvals.php:255
+#: adminpages/userinfo.php:70
+#: adminpages/userinfo.php:76
+#: adminpages/userinfo.php:101
 #: adminpages/userinfo.php:105
 #: adminpages/userinfo.php:163
+#: pmpro-approvals.php:1403
+#: pmpro-approvals.php:1412
+#: classes/class-pmpro-approvals-member-edit-panel.php:68
+#: classes/class-pmpro-approvals-member-edit-panel.php:104
 msgid "Approval Status"
 msgstr ""
 
@@ -277,22 +284,22 @@ msgid "Joined"
 msgstr ""
 
 #: adminpages/approvals.php:225
-#: adminpages/userinfo.php:76
 #: adminpages/approvals.php:231
-#: adminpages/userinfo.php:82
 #: adminpages/approvals.php:236
 #: adminpages/approvals.php:242
+#: adminpages/userinfo.php:76
+#: adminpages/userinfo.php:82
 msgid "Email Confirmation Required."
 msgstr ""
 
 #: adminpages/approvals.php:238
 #: adminpages/approvals.php:244
-#: adminpages/userinfo.php:92
 #: adminpages/approvals.php:249
 #: adminpages/approvals.php:255
 #: adminpages/approvals.php:205
-#: adminpages/userinfo.php:128
 #: adminpages/approvals.php:211
+#: adminpages/userinfo.php:92
+#: adminpages/userinfo.php:128
 #: adminpages/userinfo.php:132
 #: adminpages/userinfo.php:136
 #: adminpages/userinfo.php:190
@@ -301,12 +308,12 @@ msgstr ""
 
 #: adminpages/approvals.php:239
 #: adminpages/approvals.php:245
-#: adminpages/userinfo.php:93
 #: adminpages/approvals.php:250
 #: adminpages/approvals.php:256
 #: adminpages/approvals.php:206
-#: adminpages/userinfo.php:131
 #: adminpages/approvals.php:212
+#: adminpages/userinfo.php:93
+#: adminpages/userinfo.php:131
 #: adminpages/userinfo.php:135
 #: adminpages/userinfo.php:136
 #: adminpages/userinfo.php:193
@@ -353,10 +360,10 @@ msgstr ""
 #: adminpages/userinfo.php:58
 #: adminpages/userinfo.php:64
 #: adminpages/userinfo.php:97
-#: classes/class-pmpro-approvals-member-edit-panel.php:67
-#: classes/class-pmpro-approvals-member-edit-panel.php:103
 #: adminpages/userinfo.php:101
 #: adminpages/userinfo.php:159
+#: classes/class-pmpro-approvals-member-edit-panel.php:67
+#: classes/class-pmpro-approvals-member-edit-panel.php:103
 msgid "Membership Level"
 msgstr ""
 
@@ -373,10 +380,10 @@ msgstr ""
 #: classes/class.approvalemails.php:35
 #: classes/class.approvalemails.php:41
 #: classes/class.approvalemails.php:45
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:73
 #: classes/class.approvalemails.php:50
 #: classes/class.approvalemails.php:55
 #: classes/class.approvalemails.php:59
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:73
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:77
 #, php-format
 msgid "Your membership at %s has been approved."
@@ -385,10 +392,10 @@ msgstr ""
 #: classes/class.approvalemails.php:73
 #: classes/class.approvalemails.php:84
 #: classes/class.approvalemails.php:93
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:73
 #: classes/class.approvalemails.php:105
 #: classes/class.approvalemails.php:115
 #: classes/class.approvalemails.php:119
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:73
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:77
 #, php-format
 msgid "Your membership at %s has been denied."
@@ -397,11 +404,11 @@ msgstr ""
 #: classes/class.approvalemails.php:111
 #: classes/class.approvalemails.php:123
 #: classes/class.approvalemails.php:161
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:81
 #: classes/class.approvalemails.php:179
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:73
 #: classes/class.approvalemails.php:194
 #: classes/class.approvalemails.php:198
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:81
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:73
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:77
 #, php-format
 msgid "A member at %s is waiting approval."
@@ -410,11 +417,11 @@ msgstr ""
 #: classes/class.approvalemails.php:164
 #: classes/class.approvalemails.php:181
 #: classes/class.approvalemails.php:236
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:80
 #: classes/class.approvalemails.php:262
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:73
 #: classes/class.approvalemails.php:282
 #: classes/class.approvalemails.php:286
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:80
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:73
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:77
 #, php-format
 msgid "A member at %s has been approved."
@@ -423,11 +430,11 @@ msgstr ""
 #: classes/class.approvalemails.php:216
 #: classes/class.approvalemails.php:238
 #: classes/class.approvalemails.php:309
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:81
 #: classes/class.approvalemails.php:341
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:73
 #: classes/class.approvalemails.php:366
 #: classes/class.approvalemails.php:370
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:81
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:73
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:77
 #, php-format
 msgid "A member at %s has been denied."
@@ -443,6 +450,7 @@ msgstr ""
 #: pmpro-approvals.php:405
 #: pmpro-approvals.php:409
 #: pmpro-approvals.php:412
+#: pmpro-approvals.php:415
 msgid "Approval Settings"
 msgstr ""
 
@@ -456,6 +464,7 @@ msgstr ""
 #: pmpro-approvals.php:425
 #: pmpro-approvals.php:429
 #: pmpro-approvals.php:432
+#: pmpro-approvals.php:435
 msgid "Requires Approval?"
 msgstr ""
 
@@ -469,6 +478,7 @@ msgstr ""
 #: pmpro-approvals.php:428
 #: pmpro-approvals.php:432
 #: pmpro-approvals.php:435
+#: pmpro-approvals.php:438
 msgid "No."
 msgstr ""
 
@@ -482,6 +492,7 @@ msgstr ""
 #: pmpro-approvals.php:429
 #: pmpro-approvals.php:433
 #: pmpro-approvals.php:436
+#: pmpro-approvals.php:439
 msgid "Yes. Admin must approve new members for this level."
 msgstr ""
 
@@ -495,6 +506,7 @@ msgstr ""
 #: pmpro-approvals.php:431
 #: pmpro-approvals.php:435
 #: pmpro-approvals.php:438
+#: pmpro-approvals.php:441
 msgid "Yes. User must have an approved membership for a different level."
 msgstr ""
 
@@ -508,6 +520,7 @@ msgstr ""
 #: pmpro-approvals.php:432
 #: pmpro-approvals.php:436
 #: pmpro-approvals.php:439
+#: pmpro-approvals.php:442
 msgid "Yes. User must have an approved membership for a different level AND admin must approve new members for this level."
 msgstr ""
 
@@ -521,6 +534,7 @@ msgstr ""
 #: pmpro-approvals.php:443
 #: pmpro-approvals.php:447
 #: pmpro-approvals.php:450
+#: pmpro-approvals.php:453
 msgid "Which Level?"
 msgstr ""
 
@@ -536,6 +550,7 @@ msgstr ""
 #: pmpro-approvals.php:676
 #: pmpro-approvals.php:683
 #: pmpro-approvals.php:706
+#: pmpro-approvals.php:709
 msgid "Your previous application for this level has been denied. You will not be allowed to check out."
 msgstr ""
 
@@ -551,6 +566,7 @@ msgstr ""
 #: pmpro-approvals.php:686
 #: pmpro-approvals.php:693
 #: pmpro-approvals.php:716
+#: pmpro-approvals.php:719
 #, php-format
 msgid "Since your application to the %s level has been denied, you may not check out for this level."
 msgstr ""
@@ -567,6 +583,7 @@ msgstr ""
 #: pmpro-approvals.php:692
 #: pmpro-approvals.php:699
 #: pmpro-approvals.php:722
+#: pmpro-approvals.php:725
 #, php-format
 msgid "Your application to %s is still pending."
 msgstr ""
@@ -583,6 +600,7 @@ msgstr ""
 #: pmpro-approvals.php:696
 #: pmpro-approvals.php:703
 #: pmpro-approvals.php:726
+#: pmpro-approvals.php:729
 #, php-format
 msgid "You must be approved for %s before checking out here."
 msgstr ""
@@ -599,6 +617,7 @@ msgstr ""
 #: pmpro-approvals.php:698
 #: pmpro-approvals.php:705
 #: pmpro-approvals.php:728
+#: pmpro-approvals.php:731
 #, php-format
 msgid "You must register and be approved for <a href=\"%1$s\">%2$s</a> before checking out here."
 msgstr ""
@@ -615,6 +634,7 @@ msgstr ""
 #: pmpro-approvals.php:799
 #: pmpro-approvals.php:806
 #: pmpro-approvals.php:829
+#: pmpro-approvals.php:832
 msgid "approved"
 msgstr ""
 
@@ -630,6 +650,7 @@ msgstr ""
 #: pmpro-approvals.php:813
 #: pmpro-approvals.php:820
 #: pmpro-approvals.php:843
+#: pmpro-approvals.php:846
 #, php-format
 msgid "%1$s on %2$s by %3$s"
 msgstr ""
@@ -646,6 +667,7 @@ msgstr ""
 #: pmpro-approvals.php:815
 #: pmpro-approvals.php:822
 #: pmpro-approvals.php:845
+#: pmpro-approvals.php:848
 #, php-format
 msgid "%1$s on %2$s"
 msgstr ""
@@ -675,6 +697,8 @@ msgstr ""
 #: pmpro-approvals.php:1533
 #: pmpro-approvals.php:854
 #: pmpro-approvals.php:1583
+#: pmpro-approvals.php:857
+#: pmpro-approvals.php:1586
 msgid "pending"
 msgstr ""
 
@@ -690,6 +714,7 @@ msgstr ""
 #: pmpro-approvals.php:826
 #: pmpro-approvals.php:833
 #: pmpro-approvals.php:856
+#: pmpro-approvals.php:859
 #, php-format
 msgid "Pending Approval for %s"
 msgstr ""
@@ -728,6 +753,8 @@ msgstr ""
 #: pmpro-approvals.php:1234
 #: pmpro-approvals.php:1159
 #: pmpro-approvals.php:1280
+#: pmpro-approvals.php:1230
+#: pmpro-approvals.php:1283
 msgid "You do not have permission to perform approvals."
 msgstr ""
 
@@ -743,6 +770,7 @@ msgstr ""
 #: pmpro-approvals.php:1135
 #: pmpro-approvals.php:1142
 #: pmpro-approvals.php:1188
+#: pmpro-approvals.php:1191
 msgid "Member was approved."
 msgstr ""
 
@@ -758,6 +786,7 @@ msgstr ""
 #: pmpro-approvals.php:1203
 #: pmpro-approvals.php:1210
 #: pmpro-approvals.php:1256
+#: pmpro-approvals.php:1259
 msgid "Member was denied."
 msgstr ""
 
@@ -773,6 +802,7 @@ msgstr ""
 #: pmpro-approvals.php:1254
 #: pmpro-approvals.php:1261
 #: pmpro-approvals.php:1307
+#: pmpro-approvals.php:1310
 msgid "Approval reset."
 msgstr ""
 
@@ -789,6 +819,7 @@ msgstr ""
 #: pmpro-approvals.php:1412
 #: pmpro-approvals.php:1419
 #: pmpro-approvals.php:1494
+#: pmpro-approvals.php:1497
 msgid "Your membership requires approval before you are able to view this content."
 msgstr ""
 
@@ -805,6 +836,7 @@ msgstr ""
 #: pmpro-approvals.php:1414
 #: pmpro-approvals.php:1421
 #: pmpro-approvals.php:1496
+#: pmpro-approvals.php:1499
 msgid "Your membership application has been denied. Contact the site owners if you believe this is an error."
 msgstr ""
 
@@ -826,6 +858,7 @@ msgstr ""
 #: pmpro-approvals.php:1531
 #: pmpro-approvals.php:1537
 #: pmpro-approvals.php:1587
+#: pmpro-approvals.php:1590
 #, php-format
 msgid "Thank you for your membership to %1$s. Your %2$s membership status is: <b>%3$s</b>."
 msgstr ""
@@ -843,6 +876,7 @@ msgstr ""
 #: pmpro-approvals.php:1553
 #: pmpro-approvals.php:1559
 #: pmpro-approvals.php:1609
+#: pmpro-approvals.php:1612
 #, php-format
 msgid "Below are details about your membership account and a receipt for your initial membership invoice. A welcome email with a copy of your initial membership invoice has been sent to %s."
 msgstr ""
@@ -860,6 +894,7 @@ msgstr ""
 #: pmpro-approvals.php:1565
 #: pmpro-approvals.php:1571
 #: pmpro-approvals.php:1621
+#: pmpro-approvals.php:1624
 msgid "A user has been approved for !!membership_level_name!!"
 msgstr ""
 
@@ -876,6 +911,7 @@ msgstr ""
 #: pmpro-approvals.php:1566
 #: pmpro-approvals.php:1572
 #: pmpro-approvals.php:1622
+#: pmpro-approvals.php:1625
 msgid "Approvals - Approved Email (admin)"
 msgstr ""
 
@@ -892,6 +928,7 @@ msgstr ""
 #: pmpro-approvals.php:1571
 #: pmpro-approvals.php:1577
 #: pmpro-approvals.php:1627
+#: pmpro-approvals.php:1630
 msgid "A user has been denied for !!membership_level_name!!"
 msgstr ""
 
@@ -908,6 +945,7 @@ msgstr ""
 #: pmpro-approvals.php:1572
 #: pmpro-approvals.php:1578
 #: pmpro-approvals.php:1628
+#: pmpro-approvals.php:1631
 msgid "Approvals - Denied Email (admin)"
 msgstr ""
 
@@ -924,6 +962,7 @@ msgstr ""
 #: pmpro-approvals.php:1577
 #: pmpro-approvals.php:1583
 #: pmpro-approvals.php:1633
+#: pmpro-approvals.php:1636
 msgid "A user requires approval"
 msgstr ""
 
@@ -940,6 +979,7 @@ msgstr ""
 #: pmpro-approvals.php:1578
 #: pmpro-approvals.php:1584
 #: pmpro-approvals.php:1634
+#: pmpro-approvals.php:1637
 msgid "Approvals - Requires Approval (admin)"
 msgstr ""
 
@@ -956,6 +996,7 @@ msgstr ""
 #: pmpro-approvals.php:1585
 #: pmpro-approvals.php:1591
 #: pmpro-approvals.php:1641
+#: pmpro-approvals.php:1644
 msgid "Your membership to !!sitename!! has been approved."
 msgstr ""
 
@@ -972,6 +1013,7 @@ msgstr ""
 #: pmpro-approvals.php:1586
 #: pmpro-approvals.php:1592
 #: pmpro-approvals.php:1642
+#: pmpro-approvals.php:1645
 msgid "Approvals - Approved Email"
 msgstr ""
 
@@ -988,6 +1030,7 @@ msgstr ""
 #: pmpro-approvals.php:1591
 #: pmpro-approvals.php:1597
 #: pmpro-approvals.php:1647
+#: pmpro-approvals.php:1650
 msgid "Your membership to !!sitename!! has been denied."
 msgstr ""
 
@@ -1004,6 +1047,7 @@ msgstr ""
 #: pmpro-approvals.php:1592
 #: pmpro-approvals.php:1598
 #: pmpro-approvals.php:1648
+#: pmpro-approvals.php:1651
 msgid "Approvals - Denied Email"
 msgstr ""
 
@@ -1020,6 +1064,7 @@ msgstr ""
 #: pmpro-approvals.php:1611
 #: pmpro-approvals.php:1617
 #: pmpro-approvals.php:1667
+#: pmpro-approvals.php:1670
 msgid "Your membership account is now pending. You will be notified once your account has been approved/denied."
 msgstr ""
 
@@ -1036,6 +1081,7 @@ msgstr ""
 #: pmpro-approvals.php:1804
 #: pmpro-approvals.php:1810
 #: pmpro-approvals.php:1861
+#: pmpro-approvals.php:1864
 msgid "User Approval Log"
 msgstr ""
 
@@ -1057,6 +1103,7 @@ msgstr ""
 #: pmpro-approvals.php:1927
 #: pmpro-approvals.php:1933
 #: pmpro-approvals.php:1984
+#: pmpro-approvals.php:1987
 msgid "No approval history found."
 msgstr ""
 
@@ -1073,6 +1120,7 @@ msgstr ""
 #: pmpro-approvals.php:2159
 #: pmpro-approvals.php:2165
 #: pmpro-approvals.php:2221
+#: pmpro-approvals.php:2246
 msgid "View Documentation"
 msgstr ""
 
@@ -1089,6 +1137,7 @@ msgstr ""
 #: pmpro-approvals.php:2159
 #: pmpro-approvals.php:2165
 #: pmpro-approvals.php:2221
+#: pmpro-approvals.php:2246
 msgid "Docs"
 msgstr ""
 
@@ -1105,6 +1154,7 @@ msgstr ""
 #: pmpro-approvals.php:2160
 #: pmpro-approvals.php:2166
 #: pmpro-approvals.php:2222
+#: pmpro-approvals.php:2247
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -1121,6 +1171,7 @@ msgstr ""
 #: pmpro-approvals.php:2160
 #: pmpro-approvals.php:2166
 #: pmpro-approvals.php:2222
+#: pmpro-approvals.php:2247
 msgid "Support"
 msgstr ""
 
@@ -1141,6 +1192,7 @@ msgstr ""
 #: pmpro-approvals.php:1387
 #: pmpro-approvals.php:1394
 #: pmpro-approvals.php:1469
+#: pmpro-approvals.php:1472
 msgid "Membership Denied"
 msgstr ""
 
@@ -1156,6 +1208,7 @@ msgstr ""
 #: pmpro-approvals.php:722
 #: pmpro-approvals.php:729
 #: pmpro-approvals.php:752
+#: pmpro-approvals.php:755
 msgid "You should pass a level ID to getUserApproval."
 msgstr ""
 
@@ -1170,6 +1223,7 @@ msgstr ""
 #: pmpro-approvals.php:769
 #: pmpro-approvals.php:776
 #: pmpro-approvals.php:799
+#: pmpro-approvals.php:802
 msgid "You should pass a level ID to getUserApprovalStatus."
 msgstr ""
 
@@ -1184,6 +1238,7 @@ msgstr ""
 #: pmpro-approvals.php:1113
 #: pmpro-approvals.php:1120
 #: pmpro-approvals.php:1166
+#: pmpro-approvals.php:1169
 msgid "No level ID given. Please pass a level ID to approveMember()."
 msgstr ""
 
@@ -1198,6 +1253,7 @@ msgstr ""
 #: pmpro-approvals.php:1181
 #: pmpro-approvals.php:1188
 #: pmpro-approvals.php:1234
+#: pmpro-approvals.php:1237
 msgid "No level ID given. Please pass a level ID to denyMember()."
 msgstr ""
 
@@ -1212,6 +1268,7 @@ msgstr ""
 #: pmpro-approvals.php:1234
 #: pmpro-approvals.php:1241
 #: pmpro-approvals.php:1287
+#: pmpro-approvals.php:1290
 msgid "No level ID given. Please pass a level ID to resetMember()."
 msgstr ""
 
@@ -1225,6 +1282,7 @@ msgstr ""
 #: pmpro-approvals.php:1385
 #: pmpro-approvals.php:1392
 #: pmpro-approvals.php:1467
+#: pmpro-approvals.php:1470
 msgid "Membership Pending Approval"
 msgstr ""
 
@@ -1251,6 +1309,7 @@ msgstr ""
 #: pmpro-approvals.php:1748
 #: pmpro-approvals.php:1754
 #: pmpro-approvals.php:1805
+#: pmpro-approvals.php:1808
 msgid "Approval Statuses"
 msgstr ""
 
@@ -1265,6 +1324,7 @@ msgstr ""
 #: pmpro-approvals.php:1792
 #: pmpro-approvals.php:1798
 #: pmpro-approvals.php:1849
+#: pmpro-approvals.php:1852
 msgid "Manage Approval Statuses"
 msgstr ""
 
@@ -1281,151 +1341,151 @@ msgid "This email is sent to the admin when a new member is approved."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:105
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:107
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:107
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:98
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:99
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:99
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:106
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:114
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:115
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:117
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:110
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:118
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:107
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:99
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:115
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:111
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:119
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:107
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:99
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:117
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:111
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:121
 msgid "The name of the member."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:106
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:108
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:108
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:97
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:98
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:96
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:99
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:100
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:100
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:107
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:115
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:116
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:118
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:104
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:110
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:104
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:111
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:119
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:108
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:100
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:116
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:112
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:120
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:108
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:100
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:118
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:112
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:122
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:97
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:104
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:110
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:108
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:114
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:98
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:96
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:104
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:102
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:108
 msgid "The email address of the member."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:107
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:109
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:109
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:98
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:99
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:97
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:100
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:101
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:101
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:108
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:116
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:117
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:119
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:105
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:111
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:105
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:112
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:120
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:109
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:101
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:117
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:113
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:121
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:109
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:101
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:119
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:113
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:123
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:98
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:105
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:111
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:109
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:115
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:99
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:97
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:105
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:103
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:109
 msgid "The ID of the membership level."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:108
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:110
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:110
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:99
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:100
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:98
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:101
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:102
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:102
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:109
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:117
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:118
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:120
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:106
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:112
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:106
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:113
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:121
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:110
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:102
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:118
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:114
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:122
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:110
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:102
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:120
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:114
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:124
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:99
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:106
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:112
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:110
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-approved.php:116
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:100
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:98
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:106
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:104
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-application-denied.php:110
 msgid "The name of the membership level."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:109
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:111
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:111
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:102
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:103
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:103
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:110
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:118
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:119
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:121
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:114
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:122
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:111
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:103
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:119
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:115
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:123
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:111
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:103
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:121
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:115
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:125
 msgid "The URL of the profile page for the member."
 msgstr ""
 
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:161
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:163
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:179
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:183
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:162
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:164
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:180
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:184
 #: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:164
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:167
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:185
+#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:189
 #: classes/class.approvalemails.php:174
 #: classes/class.approvalemails.php:255
 #: classes/class.approvalemails.php:336
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:163
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:164
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:167
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:179
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:180
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:185
 #: classes/class.approvalemails.php:189
 #: classes/class.approvalemails.php:275
 #: classes/class.approvalemails.php:361
 #: classes/class.approvalemails.php:193
 #: classes/class.approvalemails.php:279
 #: classes/class.approvalemails.php:365
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-approved.php:183
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-denied.php:184
-#: classes/email-templates/class-pmpro-email-template-pmpro-approvals-admin-notification-approval.php:189
 msgid "Admin"
 msgstr ""
 
@@ -1509,37 +1569,41 @@ msgstr ""
 #: pmpro-approvals.php:1651
 #: pmpro-approvals.php:1657
 #: pmpro-approvals.php:1708
+#: pmpro-approvals.php:1711
 msgid "Extra Fields:"
 msgstr ""
 
 #: adminpages/approvals.php:62
-#: pmpro-approvals.php:406
 #: adminpages/approvals.php:102
-#: pmpro-approvals.php:411
 #: adminpages/approvals.php:106
+#: pmpro-approvals.php:406
+#: pmpro-approvals.php:411
 #: pmpro-approvals.php:415
 #: pmpro-approvals.php:418
+#: pmpro-approvals.php:421
 msgid "Paid Memberships Pro - Approvals Add On Documentation"
 msgstr ""
 
 #: adminpages/approvals.php:62
-#: pmpro-approvals.php:406
 #: adminpages/approvals.php:102
-#: pmpro-approvals.php:411
 #: adminpages/approvals.php:106
+#: pmpro-approvals.php:406
+#: pmpro-approvals.php:411
 #: pmpro-approvals.php:415
 #: pmpro-approvals.php:418
+#: pmpro-approvals.php:421
 msgid "Approvals Add On"
 msgstr ""
 
 #. translators: %s: Link to Approvals Add On documentation.
 #: adminpages/approvals.php:64
-#: pmpro-approvals.php:410
 #: adminpages/approvals.php:104
-#: pmpro-approvals.php:415
 #: adminpages/approvals.php:108
+#: pmpro-approvals.php:410
+#: pmpro-approvals.php:415
 #: pmpro-approvals.php:419
 #: pmpro-approvals.php:422
+#: pmpro-approvals.php:425
 #, php-format
 msgid "Learn more about using the %s."
 msgstr ""
@@ -1640,14 +1704,14 @@ msgid "Applicant"
 msgstr ""
 
 #: adminpages/approvals.php:199
-#: classes/class-pmpro-approvals-member-edit-panel.php:114
 #: adminpages/approvals.php:205
+#: classes/class-pmpro-approvals-member-edit-panel.php:114
 msgid "View Application"
 msgstr ""
 
 #: adminpages/approvals.php:203
-#: adminpages/userinfo.php:118
 #: adminpages/approvals.php:209
+#: adminpages/userinfo.php:118
 #: adminpages/userinfo.php:122
 #: adminpages/userinfo.php:180
 #, php-format
@@ -1655,24 +1719,24 @@ msgid "Are you sure you want to reset approval for %s?"
 msgstr ""
 
 #: adminpages/approvals.php:203
-#: adminpages/userinfo.php:119
 #: adminpages/approvals.php:209
+#: adminpages/userinfo.php:119
 #: adminpages/userinfo.php:123
 #: adminpages/userinfo.php:181
 msgid "Reset Approval"
 msgstr ""
 
 #: adminpages/approvals.php:210
-#: adminpages/userinfo.php:234
 #: adminpages/approvals.php:216
+#: adminpages/userinfo.php:234
 #: adminpages/userinfo.php:238
 #: adminpages/userinfo.php:296
 msgid "Edit Member"
 msgstr ""
 
 #: adminpages/approvals.php:213
-#: adminpages/userinfo.php:240
 #: adminpages/approvals.php:219
+#: adminpages/userinfo.php:240
 #: adminpages/userinfo.php:244
 #: adminpages/userinfo.php:302
 msgid "Edit User"
@@ -1752,36 +1816,40 @@ msgid "&#8212;"
 msgstr ""
 
 #: adminpages/userinfo.php:141
+#: adminpages/userinfo.php:145
+#: adminpages/userinfo.php:203
 #: classes/class-pmpro-approvals-member-edit-panel.php:70
 #: classes/class-pmpro-approvals-member-edit-panel.php:106
 #: pmpro-approvals.php:1690
 #: pmpro-approvals.php:1706
-#: adminpages/userinfo.php:145
 #: pmpro-approvals.php:1696
 #: pmpro-approvals.php:1712
-#: adminpages/userinfo.php:203
 #: pmpro-approvals.php:1747
 #: pmpro-approvals.php:1763
+#: pmpro-approvals.php:1750
+#: pmpro-approvals.php:1766
 msgid "Email Confirmation"
 msgstr ""
 
 #: adminpages/userinfo.php:144
+#: adminpages/userinfo.php:148
+#: adminpages/userinfo.php:206
 #: classes/class-pmpro-approvals-member-edit-panel.php:108
 #: pmpro-approvals.php:1709
-#: adminpages/userinfo.php:148
 #: pmpro-approvals.php:1715
-#: adminpages/userinfo.php:206
 #: pmpro-approvals.php:1766
+#: pmpro-approvals.php:1769
 msgid "Confirmed"
 msgstr ""
 
 #: adminpages/userinfo.php:146
+#: adminpages/userinfo.php:150
+#: adminpages/userinfo.php:208
 #: classes/class-pmpro-approvals-member-edit-panel.php:110
 #: pmpro-approvals.php:1711
-#: adminpages/userinfo.php:150
 #: pmpro-approvals.php:1717
-#: adminpages/userinfo.php:208
 #: pmpro-approvals.php:1768
+#: pmpro-approvals.php:1771
 msgid "Not Confirmed"
 msgstr ""
 
@@ -1824,6 +1892,7 @@ msgstr ""
 #: pmpro-approvals.php:1448
 #: pmpro-approvals.php:1455
 #: pmpro-approvals.php:1530
+#: pmpro-approvals.php:1533
 #, php-format
 msgid "%s Approval"
 msgstr ""
@@ -1832,6 +1901,7 @@ msgstr ""
 #: pmpro-approvals.php:1771
 #: pmpro-approvals.php:1777
 #: pmpro-approvals.php:1828
+#: pmpro-approvals.php:1831
 #, php-format
 msgid "View %s Application"
 msgstr ""
@@ -1840,6 +1910,7 @@ msgstr ""
 #: pmpro-approvals.php:1881
 #: pmpro-approvals.php:1887
 #: pmpro-approvals.php:1938
+#: pmpro-approvals.php:1941
 #, php-format
 msgid "level #%d"
 msgstr ""
@@ -1848,6 +1919,7 @@ msgstr ""
 #: pmpro-approvals.php:1885
 #: pmpro-approvals.php:1891
 #: pmpro-approvals.php:1942
+#: pmpro-approvals.php:1945
 #, php-format
 msgid "%1$s for %2$s by %3$s on %4$s"
 msgstr ""
@@ -1887,11 +1959,13 @@ msgid "Cancel"
 msgstr ""
 
 #: pmpro-approvals.php:159
+#: pmpro-approvals.php:162
 msgid "The Members List Pending link has been removed; this filter has no effect."
 msgstr ""
 
 #. translators: %1$s: membership level name
 #: pmpro-approvals.php:470
+#: pmpro-approvals.php:473
 #, php-format
 msgid "%1$s does not require approval, so any member of %1$s can check out for this level. To require an admin-approved membership, set %1$s to \"Yes. Admin must approve new members for this level.\""
 msgstr ""
