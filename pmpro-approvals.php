@@ -645,8 +645,8 @@ class PMPro_Approvals {
 			return $haslevel;
 		}
 
-		// Show the real levels in the admin.
-		if ( is_admin() ) {
+		// Show the real levels on admin page loads only. admin-ajax.php also serves frontend and webhook requests, so approval checks still apply there.
+		if ( is_admin() && ! wp_doing_ajax() ) {
 			return $haslevel;
 		}
 
