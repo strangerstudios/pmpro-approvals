@@ -149,7 +149,7 @@ class PMPro_Email_Template_PMProApprovals_Admin_Notification_Approval extends PM
 			'deny_link' => $view_profile . '&deny=' . $member->ID,
 			'subject' => $this->get_default_subject(),
 			'name' => $this->get_recipient_name(),
-			'user_login' => $this->get_recipient_name()
+			'user_login' => $member->user_login
 		);
 
 		// Preserve backward compatibility by passing an admin context object  
