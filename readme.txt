@@ -3,7 +3,7 @@ Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, approval, approvals, workflow
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 1.8.4
+Stable tag: 1.8.5
 
 Grants administrators the ability to approve/deny memberships after signup.
 
@@ -36,6 +36,9 @@ Members pending approval will not have access to view members-only content until
 View full documentation at: https://www.paidmembershipspro.com/add-ons/approval-process-membership/
 
 == Changelog ==
+= 1.8.5 - 2026-12-18 =
+* BUG FIX: Fixed the admin approval emails (approved, denied, pending) using the admin's information instead of the member's for user variables and user fields. #238 (@dparker1005)
+
 = 1.8.4 - 2026-12-09 =
 * ENHANCEMENT: Marked the `pmpro_approval_log` and `pmpro_approval_{level_id}` user meta as protected so that generic tools for showing or editing user meta skip them. #236 (@dparker1005)
 * BUG FIX: Pending and denied members are now treated as non-members during AJAX requests, matching frontend page loads. #237 (@dparker1005) (Thanks, Zim Osuji)
