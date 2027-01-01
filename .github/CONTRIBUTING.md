@@ -10,7 +10,7 @@ __Please Note:__ GitHub is for bug reports and contributions only. If you have a
 
 * __Do not report potential security vulnerabilities here or post the details publicly, including in a GitHub issue. Report them privately using the form on our [Security page](https://www.paidmembershipspro.com/documentation/advanced/security/#report-vulnerability).__ You need a free PMPro account to send a report.
 * Submit a ticket for your issue, assuming one does not already exist.
-  * Raise it on our [Issue Tracker](https://github.com/strangerstudios/paid-memberships-pro//issues)
+  * Raise it on our [Issue Tracker](https://github.com/strangerstudios/pmpro-approvals/issues/new/choose)
   * Clearly describe the issue including steps to reproduce the bug.
   * Make sure you fill in the earliest version that you know has the issue as well as the version of WordPress you're using.
 
@@ -20,7 +20,7 @@ __Please Note:__ GitHub is for bug reports and contributions only. If you have a
 * For bug fixes, checkout the DEV branch of the PMPro repository.
 * For new features and enhancements, checkout the branch for the version the feature is milestoned for.
 * Make sure to pull in any "upstream" changes first.
-	* Use `git remote add upstream https://github.com/strangerstudios/paid-memberships-pro.git` to set the upstream repo
+	* Use `git remote add upstream https://github.com/strangerstudios/pmpro-approvals.git` to set the upstream repo
 	* Use `git checkout dev` to get on the development branch.
 	* Use `git pull upstream dev` to get the latest updates.
 	* Use `git push` to push those updates to your fork.
