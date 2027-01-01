@@ -151,6 +151,9 @@ class PMPro_Approvals {
 
 		//plugin row meta
 		add_filter( 'plugin_row_meta', array( 'PMPro_Approvals', 'plugin_row_meta' ), 10, 2 );
+
+		//plugin action links
+		add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), array( 'PMPro_Approvals', 'plugin_action_links' ) );
 	}
 
 	/**
@@ -2236,6 +2239,24 @@ class PMPro_Approvals {
 
 	}
 
+
+	/**
+	 * Add a link to the plugin action links.
+	 *
+	 * @since TBD
+	 *
+	 * @param array $links The existing plugin action links.
+	 * @return array The updated plugin action links.
+	 */
+	public static function plugin_action_links( $links ) {
+		if ( defined( 'PMPRO_VERSION' ) && current_user_can( 'pmpro_approvals' ) ) {
+			$new_links = array(
+				'<a href="' . esc_url( admin_url( 'admin.php?page=pmpro-approvals&status=pending' ) ) . '">' . esc_html__( 'View Pending Approvals', 'pmpro-approvals' ) . '</a>',
+			);
+			$links = array_merge( $new_links, $links );
+		}
+		return $links;
+	}
 
 	/**
 	 * Add links to the plugin row meta
