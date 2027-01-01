@@ -683,6 +683,16 @@ class PMPro_Approvals {
 					return $haslevel;
 				}
 			}
+
+			// Levels can be checked by name, so convert names to level IDs.
+			foreach ( $levels as $key => $level ) {
+				if ( ! is_numeric( $level ) ) {
+					$level_obj = pmpro_getLevel( $level );
+					if ( ! empty( $level_obj ) ) {
+						$levels[ $key ] = $level_obj->id;
+					}
+				}
+			}
 		}
 
 		//now we need to check if the user is approved for ANY of the $levels
